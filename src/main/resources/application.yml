@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Arquitetura Spring
+  jpa:
+    show-sql: true
+  main:
+    lazy-initialization: false
+
+server:
+  port: 8081
+
+app:
+  config:
+    variavel: valor da variavel X
+    valor1: 500
